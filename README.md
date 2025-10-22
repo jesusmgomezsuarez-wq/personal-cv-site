@@ -1,6 +1,6 @@
-# Personal CV Webpage
+# Personal CF Webpage
 
-This project is a personal CV webpage designed to showcase your professional experience, skills, and education. The webpage is structured to be visually appealing and easy to navigate, making it an effective tool for presenting your qualifications.
+This project is a personal CF -- webpage designed to showcase your professional experience, skills, and education. The webpage is structured to be visually appealing and easy to navigate, making it an effective tool for presenting your qualifications.
 
 ## Project Structure
 

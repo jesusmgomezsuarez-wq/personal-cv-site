@@ -1,0 +1,73 @@
+{
+  "personalInfo": {
+    "name": "John Doe",
+    "title": "Web Developer",
+    "email": "john.doe@example.com",
+    "phone": "+1234567890",
+    "location": "City, Country",
+    "linkedin": "https://www.linkedin.com/in/johndoe",
+    "github": "https://github.com/johndoe"
+  },
+  "workExperience": [
+    {
+      "jobTitle": "Front-End Developer",
+      "company": "Tech Company",
+      "location": "City, Country",
+      "startDate": "2021-01-01",
+      "endDate": "Present",
+      "responsibilities": [
+        "Developed user-friendly web applications using HTML, CSS, and JavaScript.",
+        "Collaborated with designers and back-end developers to create seamless user experiences.",
+        "Optimized applications for maximum speed and scalability."
+      ]
+    },
+    {
+      "jobTitle": "Intern Web Developer",
+      "company": "Startup Inc.",
+      "location": "City, Country",
+      "startDate": "2020-06-01",
+      "endDate": "2020-12-31",
+      "responsibilities": [
+        "Assisted in the development of web applications.",
+        "Participated in code reviews and team meetings.",
+        "Learned and applied best practices in web development."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "University Name",
+      "location": "City, Country",
+      "graduationDate": "2020-05-15"
+    }
+  ],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Git",
+    "Responsive Design"
+  ],
+  "projects": [
+    {
+      "title": "Personal Portfolio",
+      "description": "A personal portfolio website showcasing my projects and skills.",
+      "link": "https://johndoe.github.io/portfolio"
+    },
+    {
+      "title": "E-commerce Site",
+      "description": "An e-commerce website built with React and Node.js.",
+      "link": "https://johndoe.github.io/ecommerce"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Certified Web Developer",
+      "issuer": "Certification Authority",
+      "date": "2021-08-01"
+    }
+  ]
+}
