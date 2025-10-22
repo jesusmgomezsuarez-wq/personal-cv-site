@@ -1,73 +1,95 @@
 {
   "personalInfo": {
-    "name": "John Doe",
-    "title": "Web Developer",
-    "email": "john.doe@example.com",
-    "phone": "+1234567890",
-    "location": "City, Country",
-    "linkedin": "https://www.linkedin.com/in/johndoe",
-    "github": "https://github.com/johndoe"
+    "name": "Jesus Maria Gomez Suarez",
+    "title": "Maestro de artes arcanas, cazador de gamusinos y auxiliar informatico",
+    "email": "jesusmgomezsuarez@gmail.com",
+    "phone": "+155155155155",
+    "location": "Arkham, Massachusetts"
   },
   "workExperience": [
     {
-      "jobTitle": "Front-End Developer",
-      "company": "Tech Company",
-      "location": "City, Country",
-      "startDate": "2021-01-01",
-      "endDate": "Present",
+      "jobTitle": "Accededor Mortal",
+      "company": "La mia misma",
+      "location": "Gotham, USA",
+      "startDate": "0001-12-26",
+      "endDate": "2000-05-05",
       "responsibilities": [
-        "Developed user-friendly web applications using HTML, CSS, and JavaScript.",
-        "Collaborated with designers and back-end developers to create seamless user experiences.",
-        "Optimized applications for maximum speed and scalability."
+        "No crear agujeros en el tejido espaciotemporal.",
+        "Conservar la cordura mientras se enfrenta a horrores indescriptibles.",
+        "No leer el Necronomicón en voz alta."
       ]
     },
     {
-      "jobTitle": "Intern Web Developer",
-      "company": "Startup Inc.",
-      "location": "City, Country",
-      "startDate": "2020-06-01",
-      "endDate": "2020-12-31",
+      "jobTitle": "Maestro Aluminati",
+      "company": "IA,IA, ShubNiggurath",
+      "location": "Kingsport, Massachusetts",
+      "startDate": "2000-06-01",
+      "endDate": "presente",
       "responsibilities": [
-        "Assisted in the development of web applications.",
-        "Participated in code reviews and team meetings.",
-        "Learned and applied best practices in web development."
+        "Desarrollar rituales para invocar entidades cósmicas para tomar un piscolabis.",
+        "Mantener la discreción sobre los secretos del universo.",
+        "Enseñar a los nuevos reclutas a no volverse locos."
       ]
     }
   ],
   "education": [
     {
-      "degree": "Bachelor of Science in Computer Science",
-      "institution": "University Name",
-      "location": "City, Country",
-      "graduationDate": "2020-05-15"
+      "degree": "Bachiller en Lenguas impronunciables",
+      "institution": "Universidad Invisible",
+      "location": "Ankh-Morpork, Discworld",
+      "institution": "Unseen University",
+      "graduationDate": "1020-05-15"
     }
   ],
   "skills": [
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "React",
-    "Node.js",
-    "Git",
-    "Responsive Design"
+    "Aklo",
+    "Melnibonés",
+    "Sindarin",
+    "Quenya",
+    "Klingon",
+    "COBOL",
+    "Circulos de invocaciónn con Responsive Design"
   ],
   "projects": [
     {
-      "title": "Personal Portfolio",
-      "description": "A personal portfolio website showcasing my projects and skills.",
-      "link": "https://johndoe.github.io/portfolio"
+      "title": "Codex Gygax",
+      "description": "Como el codex gigas pero mejor.",
     },
     {
-      "title": "E-commerce Site",
-      "description": "An e-commerce website built with React and Node.js.",
-      "link": "https://johndoe.github.io/ecommerce"
+      "title": "Como  hablar dragón sin silbar al pronunciar las eses",
+      "description": "Una guía util de como no parecer un lagarto paleto",
     }
   ],
   "certifications": [
     {
-      "title": "Certified Web Developer",
-      "issuer": "Certification Authority",
-      "date": "2021-08-01"
+      "title": "Certificación en Cocktails con explosivos",
+      "issuer": "Nobel University",
+      "date": "2020-08-01"
+    },
+    {
+      "title": "Maestro en malabares con espadas de fuego",
+      "issuer": "Circus of the Damned",
+      "date": "2018-11-15"
+    },
+    {
+      "title": "Experto en extraer roedores orejilargos de protectores craneales cilíndricos",
+      "issuer": "Institute of Peculiar Professions",
+      "date": "2019-06-20"
+    },
+    {
+      "title": "Lenguas muertas y zombis...Nivel Medio",
+      "issuer": "NecroTech Academy",
+      "date": "2021-03-10"
+    },
+    {
+      "title": "Cazador de gamusinos avanzado",
+      "issuer": "Gamusino Hunting Association",
+      "date": "2017-09-05"
+    },
+    {
+      "title": "Como montar un unicornio sin pincharte el culo",
+      "issuer": "Mythical Creatures Training Center",
+      "date": "2022-12-12"
     }
   ]
 }
